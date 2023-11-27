@@ -21,3 +21,20 @@
 2. The PDF command originally generated PDF for all the historical transactions stored in the bot. But, the user might not need very old transaction details in the pdf, therefore we improved the command to handle from and to dates too. The user can specify from and to date and pdf will contain data only for that time period.
 
 ![image](https://github.com/Mrityunjay243/dollar_bot/assets/50790953/3d5c8ef8-6952-4ba3-8972-42c40cdd287c)
+
+# Discord Support 
+
+Added Discord support and now it can be added as a bot to your server.
+
+Features added to Discord support
+- Add an Expense 
+- Delete an expense
+- See Interactive diagrams for Expenses added 
+- Filter Out using Date
+
+Video Demonstrating it.. 
+[DiscordBot](https://github.com/Mrityunjay243/dollar_bot/assets/48481966/8fd64294-9718-4a39-a718-75ec2925cb9e)
+
+ 
+
+
