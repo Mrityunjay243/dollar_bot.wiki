@@ -28,12 +28,30 @@ Added Discord support and now it can be added as a bot to your server.
 
 Features added to Discord support
 - Add an Expense 
+Using the #add command a user can add any expense he / she likes from the dropdown menu that appears.
 - Delete an expense
-- See Interactive diagrams for Expenses added 
-- Filter Out using Date
+If a user wishes to delete a particular expense he/she can delete it using the #delete command.
 
-Video Demonstrating it.. 
-[DiscordBot](https://github.com/Mrityunjay243/dollar_bot/assets/48481966/8fd64294-9718-4a39-a718-75ec2925cb9e)
+- See Interactive diagrams for Expenses added 
+#chart shows charts within a particular date
+
+![image](https://github.com/Mrityunjay243/dollar_bot/assets/48481966/9dae8841-861d-4275-9bf1-10093d7b854c)
+
+- Edit can Expense
+
+#edit lets you edit a particular expense if it's present in the database.
+
+![image](https://github.com/Mrityunjay243/dollar_bot/assets/48481966/cc72e9f1-e567-42ec-8c85-7b0ec419e6b1)
+
+- Display all Expenses
+
+#display and #history commands are used to display all expenses that have happened
+
+![image](https://github.com/Mrityunjay243/dollar_bot/assets/48481966/5fcad100-bd1c-4d91-8461-af455a8d9bcb)
+
+Video Demonstrating all Features
+[DiscordBot.webm](https://github.com/Mrityunjay243/dollar_bot/assets/48481966/43360243-d92f-408d-90cc-c336a969dc46)
+
 
  
 
